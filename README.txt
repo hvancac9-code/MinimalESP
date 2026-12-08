@@ -1,0 +1,1 @@
+Minimal ESP source project for Minecraft Java 1.21.11 / Fabric 0.18.4. J toggles container outlines; K toggles dropped-item outlines. Requires Java 21 and Gradle. Build with `gradle build`; output is in build/libs. This archive contains source, not a precompiled or tested JAR.
