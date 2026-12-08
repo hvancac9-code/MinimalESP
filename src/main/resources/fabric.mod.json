@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "minimalesp",
+  "version": "1.0.0",
+  "name": "MinimalESP",
+  "description": "Minimal Chest and Item ESP",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.minimalesp.MinimalESP"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
